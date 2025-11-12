@@ -1,0 +1,7 @@
+# 忽略指定的文件和目录
+eval_output/
+exec_mult.log
+exec_mult.sh
+nohup.out
+outpics/
+runlogs/
